@@ -27,8 +27,9 @@
   </a>
 </p>
 
+<!-- ANIMATED NEURAL LINING MESH -->
 <p align="center">
-  <img src="./Cyber%20Divider.svg" width="100%" alt="divider" />
+  <img src="./cyber-mesh.svg" width="100%" alt="Cyber Neural Mesh" />
 </p>
 
 <!-- ANIMATED ROOT TERMINAL BOOT -->
@@ -48,8 +49,9 @@
 | **ErrorTune** | Offline-first Android media player engineered for smooth, distraction-free playback | `ANDROID` `OFFLINE` |
 | **GymBro** | Offline workout tracking companion built for both web and Android | `WEB` `ANDROID` |
 
+<!-- ANIMATED NEURAL LINING MESH -->
 <p align="center">
-  <img src="./Cyber%20Divider.svg" width="100%" alt="divider" />
+  <img src="./cyber-mesh.svg" width="100%" alt="Cyber Neural Mesh" />
 </p>
 
 ### `[ 02 ] // ARSENAL & TOOLKIT`
@@ -65,8 +67,9 @@
   <img src="https://img.shields.io/badge/GITHUB_ACTIONS-08080a?style=for-the-badge&logo=githubactions&logoColor=ff1a1a" alt="GitHub Actions" />
 </p>
 
+<!-- ANIMATED NEURAL LINING MESH -->
 <p align="center">
-  <img src="./Cyber%20Divider.svg" width="100%" alt="divider" />
+  <img src="./cyber-mesh.svg" width="100%" alt="Cyber Neural Mesh" />
 </p>
 
 ### `[ 03 ] // LIVE TELEMETRY`
