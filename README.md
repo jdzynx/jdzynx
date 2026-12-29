@@ -82,6 +82,11 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=jdzynx&bg_color=070709&color=ff4d4d&line=ff1a1a&point=ffffff&area=true&area_color=660000&hide_border=false&custom_title=COMMIT_PULSE_//_%40jdzynx" width="100%" alt="Activity Graph" />
 </p>
 
+<!-- ANIMATED BLACK & RED CONTRIBUTION SNAKE -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jdzynx/jdzynx/output/github-snake-dark.svg" width="100%" alt="Black & Red Contribution Snake" />
+</p>
+
 <!-- ANIMATED RADAR FOOTER -->
 <p align="center">
   <img src="./Footer%20Hud.svg" width="100%" alt="End of Transmission Footer" />
