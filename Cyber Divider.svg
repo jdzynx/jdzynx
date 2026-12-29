@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 22" width="850" height="22">
+  <defs>
+    <linearGradient id="pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff1a1a" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ff1a1a" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ff1a1a" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="dglow" x="-20%" y="-200%" width="140%" height="500%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <line x1="0" y1="11" x2="850" y2="11" stroke="#330000" stroke-width="2"/>
+  <rect x="-180" y="9" width="180" height="4" rx="2" fill="url(#pulse)" filter="url(#dglow)">
+    <animate attributeName="x" from="-180" to="850" dur="2.6s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="425" cy="11" r="3.5" fill="#ff1a1a">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+</svg>
