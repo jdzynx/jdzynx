@@ -45,9 +45,9 @@
 
 | Module | Payload Description | Stack / Mode |
 | :--- | :--- | :--- |
-| **[JD \| ProfileOS](https://jdzynx.github.io/JD-ProfileOS)** | Interactive personal OS-style portfolio with dark cyber aesthetic, UI animations & gesture controls | `WEB` `DARK-UI` |
-| **ErrorTune** | Offline-first Android media player engineered for smooth, distraction-free playback | `ANDROID` `OFFLINE` |
-| **GymBro** | Offline workout tracking companion built for both web and Android | `WEB` `ANDROID` |
+| **[JD \| ProfileOS](https://jdzynx.github.io/JD-ProfileOS)** | Interactive personal OS-style portfolio with dark cyber aesthetic, UI animations & gesture controls ([Repo](https://github.com/jdzynx/JD-ProfileOS)) | `WEB` `DARK-UI` |
+| **[ErrorTune](https://github.com/jdzynx/ERRORTUNE-RED-HACKER)** | Offline-first Android media player engineered for smooth, distraction-free playback | `ANDROID` `OFFLINE` |
+| **[GymBro](https://github.com/jdzynx/gymbro)** | Offline workout tracking companion built for both web and Android | `WEB` `ANDROID` |
 
 <!-- ANIMATED NEURAL LINING MESH -->
 <p align="center">
