@@ -29,7 +29,7 @@
 
 <!-- ANIMATED NEURAL LINING MESH -->
 <p align="center">
-  <img src="./cyber-mesh.svg" width="100%" alt="Cyber Neural Mesh" />
+  <img src="./Cyber%20Mesh.svg" width="100%" alt="Cyber Neural Mesh" />
 </p>
 
 <!-- ANIMATED ROOT TERMINAL BOOT -->
@@ -51,7 +51,7 @@
 
 <!-- ANIMATED NEURAL LINING MESH -->
 <p align="center">
-  <img src="./cyber-mesh.svg" width="100%" alt="Cyber Neural Mesh" />
+  <img src="./Cyber%20Mesh.svg" width="100%" alt="Cyber Neural Mesh" />
 </p>
 
 ### `[ 02 ] // ARSENAL & TOOLKIT`
@@ -69,7 +69,7 @@
 
 <!-- ANIMATED NEURAL LINING MESH -->
 <p align="center">
-  <img src="./cyber-mesh.svg" width="100%" alt="Cyber Neural Mesh" />
+  <img src="./Cyber%20Mesh.svg" width="100%" alt="Cyber Neural Mesh" />
 </p>
 
 ### `[ 03 ] // LIVE TELEMETRY`
